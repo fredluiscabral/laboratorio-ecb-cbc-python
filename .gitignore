@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+saida_ecb_cbc/
+saida_ecb_cbc_rgb/
+resultados/*
+!resultados/.gitkeep
+*.log
+*~
+.DS_Store
